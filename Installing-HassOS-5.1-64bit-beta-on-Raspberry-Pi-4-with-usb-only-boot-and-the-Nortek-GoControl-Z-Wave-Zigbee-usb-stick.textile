@@ -5,7 +5,7 @@ filename: "hassos_rpi4-64-5.1.img.gz":https://github.com/home-assistant/operatin
 
 - Extract hassos_rpi4-64-5.1.img file from .gz container
 
-- Burn hassos_rpi4-64-5.1.img to ssd using Raspberry Pi Imager (https://www.raspberrypi.org/downloads/).
+- Burn hassos_rpi4-64-5.1.img to ssd using Raspberry Pi Imager ("https://www.raspberrypi.org/downloads/":https://www.raspberrypi.org/downloads/).
 
 - Mount ssd drive in Windows to access hassos-boot drive.
 
