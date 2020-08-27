@@ -45,8 +45,7 @@ make sure this entry is not commented out with #
 
 - Installed and started File editor from Add-on store.
 
-- The Documentation tab at the top of any Add-on's description will let you know of any special requirements 
-it's a good idea to check the Documentation before starting an Add-on.
+- The Documentation tab at the top of any Add-on's description will let you know of any special requirements, it's a good idea to check the Documentation before starting an Add-on.
 
 - Turned on Show in sidebar via toggle on File editor Info screen.
 
