@@ -25,7 +25,7 @@ filename: "hassos_rpi4-64-5.1.img.gz":https://github.com/home-assistant/operatin
 
 - Created login credentials.
 
-- Named home, selected location via map, set timezone in UTC format to (GMT-6:00) Central Time which auto-corrects to America/Chicago, set elevation in meters, and selected Imperial unit system.
+- Named home, selected location via map, set timezone in UTC format to (GMT-6:00) Central Time which auto-corrects to America/Chicago ("TZ database time zones for Home Assistant":https://en.wikipedia.org/wiki/List_of_tz_database_time_zones), set elevation in meters, and selected Imperial unit system.
 
 - Skipped detected intergration setup and finished initial setup.
 
