@@ -33,8 +33,7 @@ make sure this entry is not commented out with #
 
 - Skipped detected intergration setup and finished initial setup.
 
-- Went to user settings on the bottom row of the left sidebar and changed theme to dark and chose some custom colors
-also enabled Advanced Mode via the toggle on this screen.
+- Went to user settings on the bottom row of the left sidebar and changed theme to dark and chose some custom colors, also enabled Advanced Mode via the toggle on this screen.
 
 - Went to Supervisor in left sidebar and then selected Add-on Store at the top of the main screen.
 
