@@ -1,0 +1,110 @@
+HassOS 5.1 beta install on Raspberry Pi 4 8gb
+
+- Download 64 bit HassOS 5.1 image for Raspberry Pi 4 from https://github.com/home-assistant/operating-system/releases.
+filename:  hassos_rpi4-64-5.1.img.gz
+
+- Extract hassos_rpi4-64-5.1.img file from .gz container
+
+- Burn hassos_rpi4-64-5.1.img to ssd using Raspberry Pi Imager (https://www.raspberrypi.org/downloads/).
+
+- Mount ssd drive in Windows to access hassos-boot drive.
+
+- Open config.txt in text editor.
+
+- Under dtparam section add dtparam=sd_poll_once=on - makes sure this entry is not commented out with #
+
+- Save file, eject ssd drive from Windows, and connect the drive to a usb 3 port on Raspberry Pi.
+
+- Make sure there is no microsd card in the Raspberry Pi and power it on ***keyboard, monitor, and mouse don't need to be connected to    Raspberry Pi to complete HassOS installation***
+    
+- Completion time can vary, but on a 2.5" Samsung SSD connected via a StarTech SATA to USB 3 cable (USB3S2SAT3CB) plugged into a powered usb 3 hub plugged into the Raspberry Pi usb 3 port the "Preparing Home Assistant" screen was accessible at http://homeassistant.local:8123 within 2 minutes.
+
+- While you can bookmark http://homeassistant.local:8123 to access Home Assistant its a good idea to assign a static ip address to your HassOS Raspberry Pi in your router, you'll be able to access Home Assistant at that static ip address on port 8123.
+
+- The "Preparing Home Assistant" screen says to expect a 20 minute wait, at 4 minutes 15 seconds the screen changed to asking me for my preferred user credentials.
+
+- Created login credentials.
+
+- Named home, selected location via map, set timezone in UTC format to (GMT-6:00) Central Time which auto-corrects to America/Chicago, set elevation in meters, and selected Imperial unit system.
+
+- Skipped detected intergration setup and finished initial setup.
+
+- Went to user settings on the bottom row of the left sidebar and changed theme to dark and chose some custom colors
+also enabled Advanced Mode via the toggle on this screen.
+
+- Went to Supervisor in left sidebar and then selected Add-on Store at the top of the main screen.
+
+- Selected Samba share and installed it, clicked Configuration at the top of the screen and entered a new username and password (this could just be the main Home Assistant username and password), clicked save, clicked info at top of screen, and clicked start.
+
+- You can now access the filesystem on HassOS via smb://homeassistant.local/ or smb://static-ip-address-of-raspberry-pi/ on any device in your home network.
+
+- The main configuration file is config/configuration.yaml you'll edit this file to add some new devices, create groups of devices, and integrate some services.
+
+- Installed and started File editor from Add-on store.
+
+- The Documentation tab at the top of any Add-on's description will let you know of any special requirements 
+it's a good idea to check the Documentation before starting an Add-on.
+
+- Turned on Show in sidebar via toggle on File editor Info screen.
+
+- Clicked File editor in sidebar and clicked the white folder icon at the top left of the File editor screen,
+this gives you a quick way to edit system files directly from the Home Assistant user interface.
+
+- Clicked configuration.yaml and then clicked in the right side of the screen to edit the file, if you make any changes to the file 
+a red disk icon will appear at the top right of the screen, you have to click this to save changes.
+
+- Any time you edit the configuration.yaml file click Configuration near the bottom of the sidebar and scroll down to Server Controls,
+from hear click Check Configuration, this tells you if you messed of the yaml formatting in your configuration.yaml.
+  
+- Just below, in Server Management click restart to restart the Home Assistant server, you have to restart the server for any 
+changes you made to configuration.yaml to take effect.
+
+- Restarting the server doesn't actually restart the Raspberry Pi.
+
+- To restart the Raspberry Pi click Supervisor in the sidebar, click the System tab at the top of the screen, and under Host System you can select Reboot or Shutdown.
+  
+- Under Supervisor just to the left of Host system I clicked Join Beta Channel to get beta updates since HassOS 5.1 is in the beta channel.
+Update notifications appear when you click Supervisor in the sidebar, it's important to never install an update lower than 5.1 as this will bork your installation.
+
+- Beginning install of the Nortek Zigbee and Zwave radio receivers, here are two straightforward videos on installing these through edits to the configuration.yaml:
+
+  https://www.youtube.com/watch?v=W0HD5mTqocA    
+
+  https://www.youtube.com/watch?v=TUpCH3Ehv7Q
+
+- Plug Nortek receiver via usb 3 extenstion cable into a usb 3 port on the Raspberry Pi.
+
+- Go to Supervisor then System and then Hardware and check that /dev/ttyUSB0 and /dev/ttyUSB1 are detected under serial
+  ttyUSB0 is for zwave and ttyUSB1 is for zigbee, restart the host system if you don't see these.
+
+- Click File editor and edit the configuration.yaml file.
+
+- Add this to the file leaving an empty line in-between your edit and the last existing entry:
+
+zwave:
+ usb_path: /dev/ttyUSB0
+
+zha:
+ usb_path: /dev/ttyUSB1
+ database_path: /config/zigbee
+
+- You have to ctrl c and ctrl v to copy and paste into File editor, it doesn't allow right click copy/paste. Watch the spaces and indentations, if they aren't right you'll get errors when you check your configuration before restarting the server.
+
+- Save changes, check configuration, and restart the server.
+
+- For Zwave:  Under Configuration/Integrations/Z-Wave/configure is where you'll add and manage Zwave devices.
+
+- To add a Zwave device just put the device in pairing mode as per it's instructions and then click Add Node under Z-Wave/Configure
+  all the Samsung SmartThings devices use Zwave.
+
+- For Zigbee:  under Configuration/Integrations click the big plus button at the bottom right of the screen, search for Zigbee, and click on Zigbee Home Automation.
+
+- Click on Serial Device Path and select ttyUSB1 for the Zigbee radio and click submit, select or create a new Area for the device (it really doesn't matter which area you put the radio in), and click finish.
+
+- To add a Zigbee device go to Configuration/Integrations/Zigbee Home Automation/Configure and click the big plus sign button at the bottom right to search for a device once you've placed your device in pairing mode (if you don't know already, if you hold a Hue dimmer switch next to a Hue light and hold the On and Off buttons together for around 12 seconds until the light blinks twice it puts the Hue light in pairing mode), choose a name for your device or accept the default, and choose or create a new area for the device, all the Philips hue and Xiaomi Aqara devices use Zigbee.
+
+- Philips Hue devices can now be managed without the Philips Hub.
+
+- If you do want to add the Philips hub go to Configuration/Integrations and Home Assistant has probably already detected the Hue hub
+  just click Configure on the Hue integration and tap the button on the Hue hub.
+
