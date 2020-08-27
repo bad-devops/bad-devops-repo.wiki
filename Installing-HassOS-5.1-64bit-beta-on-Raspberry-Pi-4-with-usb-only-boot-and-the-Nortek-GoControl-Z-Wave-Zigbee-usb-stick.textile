@@ -11,7 +11,11 @@ filename: "hassos_rpi4-64-5.1.img.gz":https://github.com/home-assistant/operatin
 
 - Open config.txt in text editor.
 
-- Under dtparam section add dtparam=sd_poll_once=on - makes sure this entry is not commented out with #
+- Under dtparam section add:
+
+dtparam=sd_poll_once=on 
+
+make sure this entry is not commented out with #
 
 - Save file, eject ssd drive from Windows, and connect the drive to a usb 3 port on Raspberry Pi.
 
