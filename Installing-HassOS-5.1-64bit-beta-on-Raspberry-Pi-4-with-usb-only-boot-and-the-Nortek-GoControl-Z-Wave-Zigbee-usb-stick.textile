@@ -21,7 +21,7 @@ make sure this entry is not commented out with #
 
 - Make sure there is no microsd card in the Raspberry Pi and power it on ***keyboard, monitor, and mouse don't need to be connected to    Raspberry Pi to complete HassOS installation***
     
-- Completion time can vary, but on a 2.5" Samsung SSD connected via a StarTech SATA to USB 3 cable (USB3S2SAT3CB) plugged into a powered usb 3 hub plugged into the Raspberry Pi usb 3 port the "Preparing Home Assistant" screen was accessible at "http://homeassistant.local:8123":http://homeassistant.local:8123 within 2 minutes.
+- Completion time can vary, but on a 2.5" Samsung SSD connected via a StarTech SATA to USB 3 cable ("USB3S2SAT3CB":https://www.amazon.com/StarTech-com-SATA-USB-Cable-USB3S2SAT3CB/dp/B00HJZJI84/ref=sr_1_2?dchild=1&keywords=USB3S2SAT3CB&qid=1598568344&sr=8-2) plugged into a powered usb 3 hub plugged into the Raspberry Pi usb 3 port the "Preparing Home Assistant" screen was accessible at "http://homeassistant.local:8123":http://homeassistant.local:8123 within 2 minutes.
 
 - While you can bookmark "http://homeassistant.local:8123":http://homeassistant.local:8123 to access Home Assistant its a good idea to assign a static ip address to your HassOS Raspberry Pi in your router, you'll be able to access Home Assistant at that static ip address on port 8123.
 
