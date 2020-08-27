@@ -81,12 +81,14 @@ Update notifications appear when you click Supervisor in the sidebar, it's impor
 
 - Add this to the file leaving an empty line in-between your edit and the last existing entry:
 
+<pre><code>
 zwave:
  usb_path: /dev/ttyUSB0
 
 zha:
  usb_path: /dev/ttyUSB1
  database_path: /config/zigbee
+</code></pre>
 
 - You have to ctrl c and ctrl v to copy and paste into File editor, it doesn't allow right click copy/paste. Watch the spaces and indentations, if they aren't right you'll get errors when you check your configuration before restarting the server.
 
