@@ -1,7 +1,7 @@
 HassOS 5.1 beta install on Raspberry Pi 4 8gb
 
 - Download 64 bit HassOS 5.1 image for Raspberry Pi 4 from "https://github.com/home-assistant/operating-system/releases":https://github.com/home-assistant/operating-system/releases.
-filename:  hassos_rpi4-64-5.1.img.gz
+filename:  
 
 - Extract hassos_rpi4-64-5.1.img file from .gz container
 
