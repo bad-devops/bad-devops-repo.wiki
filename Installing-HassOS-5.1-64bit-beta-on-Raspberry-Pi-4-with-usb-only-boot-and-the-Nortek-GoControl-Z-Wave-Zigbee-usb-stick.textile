@@ -68,9 +68,9 @@ Update notifications appear when you click Supervisor in the sidebar, it's impor
 
 - Beginning install of the Nortek Zigbee and Zwave radio receivers, here are two straightforward videos on installing these through edits to the configuration.yaml:
 
-  https://www.youtube.com/watch?v=W0HD5mTqocA    
+"https://www.youtube.com/watch?v=W0HD5mTqocA":https://www.youtube.com/watch?v=W0HD5mTqocA    
 
-  https://www.youtube.com/watch?v=TUpCH3Ehv7Q
+"https://www.youtube.com/watch?v=TUpCH3Ehv7Q":https://www.youtube.com/watch?v=TUpCH3Ehv7Q
 
 - Plug Nortek receiver via usb 3 extenstion cable into a usb 3 port on the Raspberry Pi.
 
