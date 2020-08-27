@@ -96,8 +96,8 @@ zha:
 
 - For Zwave:  Under Configuration/Integrations/Z-Wave/configure is where you'll add and manage Zwave devices.
 
-- To add a Zwave device just put the device in pairing mode as per it's instructions and then click Add Node under Z-Wave/Configure
-  all the Samsung SmartThings devices use Zwave.
+- To add a Zwave device just put the device in pairing mode as per it's instructions and then click Add Node under Z-Wave/Configure.
+All the Samsung SmartThings devices use Zwave.
 
 - For Zigbee:  under Configuration/Integrations click the big plus button at the bottom right of the screen, search for Zigbee, and click on Zigbee Home Automation.
 
