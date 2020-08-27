@@ -105,6 +105,5 @@ zha:
 
 - Philips Hue devices can now be managed without the Philips Hub.
 
-- If you do want to add the Philips hub go to Configuration/Integrations and Home Assistant has probably already detected the Hue hub
-  just click Configure on the Hue integration and tap the button on the Hue hub.
+- If you do want to add the Philips hub go to Configuration/Integrations and Home Assistant has probably already detected the Hue hub, just click Configure on the Hue integration and tap the button on the Hue hub.
 
