@@ -13,7 +13,7 @@ filename: "hassos_rpi4-64-5.1.img.gz":https://github.com/home-assistant/operatin
 
 - Under dtparam section add:
 
-dtparam=sd_poll_once=on 
+<pre><code>dtparam=sd_poll_once=on</code></pre> 
 
 make sure this entry is not commented out with #
 
