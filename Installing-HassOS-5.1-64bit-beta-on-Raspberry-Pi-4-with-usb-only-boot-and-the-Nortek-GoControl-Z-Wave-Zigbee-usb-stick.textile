@@ -75,8 +75,7 @@ Update notifications appear when you click Supervisor in the sidebar, it's impor
 
 - Plug Nortek receiver via usb 3 extenstion cable into a usb 3 port on the Raspberry Pi.
 
-- Go to Supervisor then System and then Hardware and check that /dev/ttyUSB0 and /dev/ttyUSB1 are detected under serial
-  ttyUSB0 is for zwave and ttyUSB1 is for zigbee, restart the host system if you don't see these.
+- Go to Supervisor then System and then Hardware and check that /dev/ttyUSB0 and /dev/ttyUSB1 are detected under serial, ttyUSB0 is for z-wave and ttyUSB1 is for zigbee, restart the host system if you don't see these.
 
 - Click File editor and edit the configuration.yaml file.
 
