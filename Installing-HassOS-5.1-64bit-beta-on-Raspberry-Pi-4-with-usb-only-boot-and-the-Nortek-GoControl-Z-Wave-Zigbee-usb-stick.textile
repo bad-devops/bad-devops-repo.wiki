@@ -58,8 +58,7 @@ a red disk icon will appear at the top right of the screen, you have to click th
 - Any time you edit the configuration.yaml file click Configuration near the bottom of the sidebar and scroll down to Server Controls,
 from hear click Check Configuration, this tells you if you messed of the yaml formatting in your configuration.yaml.
   
-- Just below, in Server Management click restart to restart the Home Assistant server, you have to restart the server for any 
-changes you made to configuration.yaml to take effect.
+- Just below, in Server Management click restart to restart the Home Assistant server, you have to restart the server for any changes you made to configuration.yaml to take effect.
 
 - Restarting the server doesn't actually restart the Raspberry Pi.
 
