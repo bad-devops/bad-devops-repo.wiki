@@ -14,7 +14,7 @@
 
 - In Nano change FIRMWARE_RELEASE_STATUS  to "stable"
 
-- In Nano you have to use arrow keys to navigate, once you've made the change use ctrl x to exit and hit Y to save changes
+- In Nano you have to use arrow keys to navigate, once you've made the change use CTRL X to exit and hit Y to save changes
 
 - Run:
 
