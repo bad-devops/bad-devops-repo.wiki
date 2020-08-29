@@ -1,4 +1,4 @@
-- Download the latest [https://github.com/hacs/integration/releases](https://github.com/hacs/integration/releases) file.
+- Download the latest [hacs.zip](https://github.com/hacs/integration/releases) file.
 
 - Create a new folder named hacs and extract the contents of hacs.zip into this folder.
 
