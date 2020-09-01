@@ -14,13 +14,13 @@
 
 `sudo raspi-config`
 
-- Navigate to Boot Options/Boot Rom Version and hit enter on E1 Latest Use the latest version boot ROM software
+- Navigate to Boot Options/Boot Rom Version and hit enter on E1 Latest Use the latest version boot ROM software.
 
 - Hit enter on YES.
 
 - Hit enter on YES to confirm Boot ROM reset to defaults.
 
-- Navigate to Boot Options/Boot Order and hit enter to select B1 USB Boot   Boot from USB Device if SD card boot fails
+- Navigate to Boot Options/Boot Order and hit enter to select B1 USB Boot   Boot from USB Device if SD card boot fails.
 
 - Hit enter to confirm USB device is default boot device.
 
